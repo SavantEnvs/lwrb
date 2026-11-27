@@ -1,0 +1,9 @@
+project: savantenvs/lwrb
+target: fuzz_lwrb_ops
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lwrb_ops/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lwrb_ops
+    libfuzzer: true
+    timeout: 5
